@@ -25,7 +25,7 @@
      ```
   1. create minimal site for import
      ```
-      lando drush --yes site-install minimal --site-name='byzantine 8' --site-mail='helloexample.com' --account-name='admin' --account-mail='admin@example.com' --account-pass='admin'
+      lando drush --yes site-install minimal --site-name='byzantine 8' --site-mail='hello@example.com' --account-name='admin' --account-mail='admin@example.com' --account-pass='admin'
      ```
   1. Update lando config to have the legacy database `vi .lando.yml`
      ```
@@ -43,5 +43,15 @@
       lando start
       ```
    1. load the legacy database into the machine
-
+      ```
+      lando db-import --host legacy dump.sql
+      ```
+   1. install the migration package into composer
+      ```
+      chmod +w sites/default
+      chmod +w sites/default/*
+      lando composer require "drupal/migrate_plus"
+      lando composer require "drupal/migrate_tools"
+      lando drush --yes en migrate_plus migrate_tools migrate_upgrade
+      ```
      
