@@ -44,3 +44,9 @@
    * database host `legacy`
    * database user `mysql`
    * database password `mysql`
+1. add composer packages for byzantine
+   ```
+   lando composer require drupal/search_api drupal/cas drupal/captcha drupal/custom_formatters drupal/facets drupal/features drupal/feeds drupal/field_group drupal/googleanalytics drupal/job_scheduler drupal/libraries drupal/omega_tools drupal/panels drupal/pathauto drupal/recaptcha drupal/xmlsitemap drupal/simple_sitemap
+
+   lando drush --yes en search_api cas menu_link_content menu_ui system captcha color comment custom_formatters facets features feeds field_group image job_scheduler google_analytics libraries omega_tools options panels path pathauto pathauto recaptcha search shortcut taxonomy token views xmlsitemap xmlsitemap_custom xmlsitemap_engines simple_sitemap
+   ```
