@@ -29,7 +29,7 @@
    ```
    mkdir sites
    mkdir sites/default
-   wget -O sites/default/settings.php https://gist.githubusercontent.com/carolyncole/a01dff9c0bb337c8532e4fa181a4eab9/raw/9d169c58aa72127d07b68af50c87dc8f00ba7724/settings.php
+   wget -O sites/default/settings.php https://gist.githubusercontent.com/carolyncole/a01dff9c0bb337c8532e4fa181a4eab9/raw/ad839dce1667ed872b0cb74110d9ba65f0930bb8/settings.php
    ```
 1. start lando `lando start`
 1. Update file permissions
