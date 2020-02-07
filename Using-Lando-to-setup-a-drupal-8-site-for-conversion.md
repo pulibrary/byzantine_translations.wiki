@@ -21,7 +21,8 @@
          - composer require "drush/drush:^9.7.1"
          - composer require "drupal/migrate_plus"
          - composer require "drupal/migrate_tools"
-         - drush --yes en migrate migrate_drupal migrate_drupal_ui
+         - composer require "drupal/migrate_upgrade"
+         - drush --yes en migrate migrate_drupal migrate_drupal_ui migrate_upgrade
    ```
 1. Add composer file `wget -O composer.json https://gist.githubusercontent.com/carolyncole/8c8db274ca9e19a1549467cb8ca1e554/raw/0ed504985b1bac6f29ed216b93f1e1097e854c9b/composer.json`
 1. Add a settings.php
